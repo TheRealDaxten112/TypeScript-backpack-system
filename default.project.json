@@ -1,0 +1,86 @@
+{
+    "name": "roblox-ts-game",
+    "tree": {
+        "$className": "DataModel",
+        "ReplicatedStorage": {
+            "$className": "ReplicatedStorage",
+            "rbxts_include": {
+                "$path": "include",
+                "node_modules": {
+                    "$className": "Folder",
+                    "@rbxts": {
+                        "$path": "node_modules/@rbxts"
+                    },
+                    "@flamework": {
+                        "$path": "node_modules/@flamework"
+                    },
+                    "@rbxts-js": {
+                        "$path": "node_modules/@rbxts-js"
+                    }
+                }
+            },
+            "shared": {
+                "$className": "Folder",
+                "$path": "out/shared"
+            },
+            "systems": {
+                "$ignoreUnknownInstances": false,
+                "$className": "Folder",
+                "BackpackSystem": {
+                    "$path": "out/systems/BackpackSystem/shared"
+                },
+                "ToolSystem": {
+                    "$path": "out/systems/ToolSystem/shared"
+                },
+                "DataSystem": {
+                    "$path": "out/systems/DataSystem/shared"
+                },
+                "PlantSystem": {
+                    "$path": "out/systems/PlantSystem/shared"
+                }
+            }
+        },
+        "ServerScriptService": {
+            "$className": "ServerScriptService",
+            "$path": "out/server",
+            "$ignoreUnknownInstances": false,
+            "systems": {
+                "$className": "Folder",
+                "BackpackSystem": {
+                    "$path": "out/systems/BackpackSystem/server"
+                },
+                "ToolSystem": {
+                    "$path": "out/systems/ToolSystem/server"
+                },
+                "DataSystem": {
+                    "$path": "out/systems/DataSystem/server"
+                },
+                "PlantSystem": {
+                    "$path": "out/systems/PlantSystem/server"
+                }
+            }
+        },
+        "StarterPlayer": {
+            "$className": "StarterPlayer",
+            "StarterPlayerScripts": {
+                "$className": "StarterPlayerScripts",
+                "$path": "out/client",
+                "systems": {
+                    "$className": "Folder",
+                    "BackpackSystem": {
+                        "$path": "out/systems/BackpackSystem/client"
+                    },
+                    "DataSystem": {
+                        "$path": "out/systems/DataSystem/client"
+                    },
+                    "ToolSystem": {
+                        "$path": "out/systems/ToolSystem/client"
+                    },
+                    "PlantSystem": {
+                        "$path": "out/systems/PlantSystem/client"
+                    }
+                }
+            }
+        }
+    }
+}
